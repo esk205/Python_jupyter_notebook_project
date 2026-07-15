@@ -1,0 +1,23 @@
+Churn,(All),,,
+,,,,
+Row Labels,Sum of Account_Age_Days,Sum of Churn,Sum of Daily_Usage_Mins,Average of Average_Daily_Minutes
+The UI is too confusing. I can't find the export button.,70850,101,889,0.205655113
+I'm very frustrated with the downtime. This is unacceptable.,67567,96,841,0.206958784
+The app crashes every time I try to upload a CSV.,57948,92,782,0.197210135
+Your API documentation is outdated and full of errors.,59485,91,820,0.204270438
+Why did my subscription price increase without notice?,57711,89,808,0.207774571
+I've been waiting for support for 3 days. I'm cancelling.,47961,72,629,0.203198417
+Just checking if my payment went through.,98734,36,6427,1.056588744
+Can I add more seats to my current plan?,100879,29,6423,1.060865052
+Is there a tutorial for the new dashboard feature?,87422,28,5631,1.028948701
+How do I change my password?,85268,28,5669,0.98907638
+When will the maintenance window end?,80764,27,5482,0.995012842
+I need to update my billing address.,94336,26,6278,1.064264622
+"Smooth experience so far, no complaints.",34176,6,5082,2.336453914
+Customer support was super helpful yesterday. Thanks!,39387,5,6165,2.200586749
+The integration with Slack works perfectly.,39239,4,5671,2.305045795
+"Just upgraded to the Pro plan, excited to use it.",35378,4,5421,2.276013482
+I love the new analytics feature! Great job.,30228,3,4441,2.241523091
+(blank),,,,
+This tool has saved my team so much time.,34606,0,4863,2.212486115
+Grand Total,1121939,737,72322,1.001794305
